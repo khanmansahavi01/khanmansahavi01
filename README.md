@@ -1,4 +1,5 @@
-## Hi there 👋
+welcoming to my GitHub!
+I specialize in uncovering patterns , building interactive dqshboards, and solving complex problems using python, SQL, and Power BI/Tableau
 
 <!--
 **khanmansahavi01/khanmansahavi01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
